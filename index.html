@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fight Club</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<canvas id="view"></canvas><div id="hurt"></div><div id="black"></div>
+<main id="ui" data-state="load">
+  <section id="title"><h1>Fight Club</h1><p id="status">Loading the basement</p><div class="bar"><i id="load"></i></div>
+    <div id="start" hidden><button id="cam">Use my hands</button><button id="keys" class="quiet">Use keyboard</button><p class="note">The camera image stays on this Mac. Stand one arm's length from the screen, with space around you.</p></div></section>
+  <section id="mode"><div class="pick"><button data-i="0"><b>Story</b><span id="storyAt"></span></button><button data-i="1"><b>Free fight</b><span>Pick any of the six men</span></button><button data-i="2" id="train" hidden><b>Practice</b><span id="trainAt"></span></button></div><p id="modeHint"></p><div class="bar hold"><i id="hold3"></i></div><button id="fresh" class="quiet" hidden>Start the story again</button></section>
+  <section id="scene"><p id="chap"></p><div id="line" aria-live="polite"><b id="who"></b><p id="say"></p></div><div class="pick" id="choice" hidden></div><p id="next"></p><div class="bar hold"><i id="hold4"></i></div></section>
+  <section id="practice"><h2 id="drill" aria-live="polite"></h2><p id="drillText"></p><div class="bar"><i id="drillBar"></i></div><dl id="results"></dl><div id="trainDone" hidden><button id="trainQuit">Finish</button><button id="trainAgain" class="quiet">Practice again</button></div><p id="saved"></p></section>
+  <section id="card"><p id="tag"></p><h2 id="name"></h2><p id="bio"></p><dl id="stats"></dl><p id="hint"></p><div class="bar hold"><i id="hold"></i></div></section>
+  <section id="hud"><div class="who foe"><span id="foeName"></span><div class="bar hp"><b></b><i id="foeHp"></i></div></div><div class="who me"><span>You</span><div class="bar hp"><b></b><i id="myHp"></i></div><div class="bar wind"><i id="myWind"></i></div></div><p id="call" aria-live="polite"></p><p id="tip"></p></section>
+  <section id="end"><h2 id="endTitle"></h2><p id="endText"></p><p id="endHint"></p><div class="bar hold"><i id="hold2"></i></div></section>
+  <figure id="pip" hidden><video id="video" playsinline muted></video><canvas id="bones" width="320" height="240"></canvas><figcaption id="track"></figcaption></figure>
+  <button id="gear" aria-label="Settings">Settings</button>
+  <dialog id="opts"><h3>Settings</h3><label>Volume<input id="vol" type="range" min="0" max="1" step=".05"></label><label>Camera shake<input id="shake" type="range" min="0" max="1" step=".05"></label><label>Opponent speed<input id="diff" type="range" min=".6" max="1.4" step=".05"></label><label>Punch sensitivity<input id="sens" type="range" min=".7" max="1.5" step=".05"></label><label class="row"><input id="flash" type="checkbox">Reduce flashes</label><button id="recal">Set my guard again</button><button id="close">Close</button></dialog>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body></html>

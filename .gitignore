@@ -1,0 +1,7 @@
+node_modules
+dist
+assets-src
+*.blend1
+.DS_Store
+practice/
+__pycache__/

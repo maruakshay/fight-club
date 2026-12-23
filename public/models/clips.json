@@ -1,0 +1,104 @@
+{
+ "idle": {
+  "dur": 1.6,
+  "hit": null,
+  "hand": null,
+  "loop": true
+ },
+ "inspect": {
+  "dur": 6,
+  "hit": null,
+  "hand": null,
+  "loop": true
+ },
+ "jab": {
+  "dur": 0.68,
+  "hit": 0.3,
+  "hand": "l",
+  "loop": false
+ },
+ "cross": {
+  "dur": 0.92,
+  "hit": 0.4,
+  "hand": "r",
+  "loop": false
+ },
+ "hook": {
+  "dur": 1.02,
+  "hit": 0.46,
+  "hand": "l",
+  "loop": false
+ },
+ "uppercut": {
+  "dur": 1.05,
+  "hit": 0.48,
+  "hand": "r",
+  "loop": false
+ },
+ "block": {
+  "dur": 1.0,
+  "hit": null,
+  "hand": null,
+  "loop": true
+ },
+ "block_hit": {
+  "dur": 0.38,
+  "hit": null,
+  "hand": null,
+  "loop": false
+ },
+ "hit_head": {
+  "dur": 0.52,
+  "hit": null,
+  "hand": null,
+  "loop": false
+ },
+ "hit_left": {
+  "dur": 0.62,
+  "hit": null,
+  "hand": null,
+  "loop": false
+ },
+ "hit_right": {
+  "dur": 0.62,
+  "hit": null,
+  "hand": null,
+  "loop": false
+ },
+ "hit_body": {
+  "dur": 0.78,
+  "hit": null,
+  "hand": null,
+  "loop": false
+ },
+ "slip": {
+  "dur": 0.62,
+  "hit": null,
+  "hand": null,
+  "loop": false
+ },
+ "stagger": {
+  "dur": 1.6,
+  "hit": null,
+  "hand": null,
+  "loop": false
+ },
+ "ko": {
+  "dur": 1.6,
+  "hit": null,
+  "hand": null,
+  "loop": false
+ },
+ "victory": {
+  "dur": 1.0,
+  "hit": null,
+  "hand": null,
+  "loop": true
+ },
+ "cheer": {
+  "dur": 1.4,
+  "hit": null,
+  "hand": null,
+  "loop": true
+ }
+}
